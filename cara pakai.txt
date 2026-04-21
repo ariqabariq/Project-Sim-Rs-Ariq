@@ -1,0 +1,21 @@
+lakukan ke 3 perintah di Bawah secara berurutan
+pastikan ke 3 perintah di Bawah dijalankan pada 3 terminal yang berbeda
+
+[perintah 1]
+cd rs_bros
+cd backend-rs-bros
+node setup-db.js
+
+[perintah 2]
+cd rs_bros
+cd backend-rs-bros
+node server.js
+
+[perintah 3]
+cd rs_bros
+cd frontend-rs-bros
+npm run dev
+
+
+http://localhost:5173/
+http://localhost/phpmyadmin/index.php?route=/sql&pos=0&db=rs_bros&table=users
